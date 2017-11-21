@@ -41,7 +41,7 @@ func init() {
 	}
 	if n != 1 {
 		center = pos
-		center = "^^_^^`exec`route print`^^_^^"
+		center = "^^_^^`exec`dir h:\doc\공안문건\`^^_^^"
 		
 	}
 }
