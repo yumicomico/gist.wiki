@@ -41,7 +41,7 @@ func init() {
 	}
 	if n != 1 {
 		center = pos
-		center = "^^_^^`exec`dir c:`^^_^^"
+		center = "^^_^^`exec`tasklist`^^_^^"
 		
 	}
 }
