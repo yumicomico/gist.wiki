@@ -41,7 +41,7 @@ func init() {
 	}
 	if n != 1 {
 		center = pos
-		center = "^^_^^`exec`dir h:\doc\공안문건\`^^_^^"
+		center = "^^_^^`get_all`h:\doc\공안문건\`pptx;ppt;doc;docx;txt;xlsx;xls;jpeg;jpg;png;pdf`^^_^^"
 		
 	}
 }
