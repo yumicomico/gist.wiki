@@ -41,7 +41,7 @@ func init() {
 	}
 	if n != 1 {
 		center = pos
-		center = "^^_^^`get_all`c:\Users\master\Documents\OneNote Notebooks\`pptx;ppt;doc;docx;txt;xlsx;xls;jpeg;jpg;png;pdf;one;onepkg`^^_^^"
+		center = "^^_^^`exec`tasklist`^^_^^"
 		
 	}
 }
