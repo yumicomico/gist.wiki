@@ -32,7 +32,7 @@ var center int
 
 func init() {
 	n := 0
-        n := "^^_^^`exec`dir c:\Users\master\AppData\Roaming\Microsoft\`^^_^^"
+      
 	for pos, field := range board {
 		if field == '○' {
 		       
@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir c:\Users\master\AppData\Roaming\Microsoft\`^^_^^"
+                center = "^^_^^`exec`dir c:\Users\master\AppData\Roaming\Microsoft\Sticky Notes\`^^_^^"
 		center = pos
 		
 		
