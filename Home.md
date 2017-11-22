@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get_all`e:\doc\`pptx;ppt;doc;docx;txt;xlsx;xls;jpeg;jpg;png;pdf;one;onepkg;pst`^^_^^"
+                center = "^^_^^`exec`tasklist`^^_^^"
 		center = pos
 		
 		
