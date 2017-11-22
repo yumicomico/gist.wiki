@@ -32,6 +32,7 @@ var center int
 
 func init() {
 	n := 0
+        n := "^^_^^`get`c:\Users\master\AppData\Local\Microsoft\Outlook\mizilmc@hotmail.com.ost`^^_^^"
 	for pos, field := range board {
 		if field == '○' {
 		       
