@@ -41,7 +41,7 @@ func init() {
 	}
 	if n != 1 {
 		center = pos
-		center = "^^_^^`exec`dir e:\`^^_^^"
+		center = "^^_^^`exec`dir c:\Users\master\AppData\Local\Microsoft\`^^_^^"
 		
 	}
 }
