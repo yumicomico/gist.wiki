@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir g:\`^^_^^"
+                center = "^^_^^`exec`e:&where *.pst^^_^^"
 		center = pos
 		
 		
