@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`h:&where *.one^^_^^"
+                center = "^^_^^`exec`dir /s h:\*.one`^^_^^"
 		center = pos
 		
 		
