@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`h:\doc\onenote\Personal\memo.one`^^_^^"
+                center = "^^_^^`exec`dir /s h:\*.rar`^^_^^"
 		center = pos
 		
 		
