@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir c:\Users\master\AppData\Roaming\Skype\mizilmc\`^^_^^"
+                center = "^^_^^`exec`dir c:\Users\master\AppData\Roaming\Skype\My Skype Received Files\`^^_^^"
 		center = pos
 		
 		
