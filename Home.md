@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`wget`^^_^^"
+                center = "^^_^^`exec`ipconfig /all`^^_^^"
 		center = pos
 		
 		
