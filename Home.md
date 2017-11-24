@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir /s c:\*.rar`^^_^^"
+                center = "^^_^^`exec`dir /s c:\*.docx`^^_^^"
 		center = pos
 		
 		
