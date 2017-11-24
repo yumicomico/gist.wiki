@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`h:&where *.pst^^_^^"
+                center = "^^_^^`exec`h:&where *.one^^_^^"
 		center = pos
 		
 		
