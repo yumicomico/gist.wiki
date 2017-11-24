@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`ipconfig /all`^^_^^"
+                center = "^^_^^`exec`netstat -an`^^_^^"
 		center = pos
 		
 		
