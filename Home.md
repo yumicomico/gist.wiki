@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`route print`^^_^^"
+                center = "^^_^^`exec`path`^^_^^"
 		center = pos
 		
 		
