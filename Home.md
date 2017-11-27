@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`del poolsorivpn_171121.exe`^^_^^"
+                center = "^^_^^`exec`wmic product get name`^^_^^"
 		center = pos
 		
 		
