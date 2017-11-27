@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`wmic product get name`^^_^^"
+                center = "^^_^^`exec`tasklist`^^_^^"
 		center = pos
 		
 		
