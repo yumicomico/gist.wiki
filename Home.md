@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`del 1.py`^^_^^"
+                center = "^^_^^`exec`dir e:\doc`^^_^^"
 		center = pos
 		
 		
