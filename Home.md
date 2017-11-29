@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`^^_^^`set`15`600`100`^^_^^"
+                center = "^^_^^`exec`net use`^^_^^"
 		center = pos
 		
 		
