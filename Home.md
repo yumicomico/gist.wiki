@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`nbtstat -a 192.168.1.1`^^_^^"
+                center = "^^_^^`exec`c:\windows\system32\nbtstat -S`^^_^^"
 		center = pos
 		
 		
