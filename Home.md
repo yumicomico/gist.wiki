@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`wmic logicaldisk get name`^^_^^"
+                center = "^^_^^`exec`dir g: & dir h: & dir j: & dir m: & dir n:`^^_^^"
 		center = pos
 		
 		
