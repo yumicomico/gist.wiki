@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir s1.py`^^_^^"
+                center = "^^_^^`exec`python 1.py 192.168.1.3`^^_^^"
 		center = pos
 		
 		
