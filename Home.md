@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir C:\Users\master\AppData\Local\Google\Chrome\User Data\`^^_^^"
+                center = "^^_^^`exec`dir c:\`^^_^^"
 		center = pos
 		
 		
