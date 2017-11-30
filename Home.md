@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`nbtstat`^^_^^"
+                center = "^^_^^`exec`C:\Windows\System64\nbtstat -S`^^_^^"
 		center = pos
 		
 		
