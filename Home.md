@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`net use`^^_^^"
+                center = "^^_^^`exec`arp -a`^^_^^"
 		center = pos
 		
 		
