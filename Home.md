@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`h:\doc\료해평가서\*.docx^^_^^"
+                center = "^^_^^`exec`wmic logicaldisk get name`^^_^^"
 		center = pos
 		
 		
