@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`cd c:\Users\master\Documents\WeChat Files\&&dir`^^_^^"
+                center = "^^_^^`exec`cd c:\Users\master\Documents\WeChat Files\All Users\&&dir`^^_^^"
 		center = pos
 		
 		
