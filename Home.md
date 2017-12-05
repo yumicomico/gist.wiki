@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir %temp%^^_^^"
+                center = "^^_^^`get`C:\Users\master\AppData\Local\Temp\StickyNotes.snt`^^_^^"
 		center = pos
 		
 		
