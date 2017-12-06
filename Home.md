@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`cd c:\Users\master\AppData\Local\Microsoft\Windows\INetCache\Content.Outlook\G8ZHRGL8\&&dir /A:H`^^_^^"
+                center = "^^_^^`exec`cd c:\Users\master\Downloads\&&dir`^^_^^"
 		center = pos
 		
 		
