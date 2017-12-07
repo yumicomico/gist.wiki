@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir \\dd-svr\Users\LCM\Backup\storm-local\`^^_^^"
+                center = "^^_^^`exec`dir \\dd-svr\Users\LCM\Backup\test\`^^_^^"
 		center = pos
 		
 		
