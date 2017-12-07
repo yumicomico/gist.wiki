@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`\\dd-svr\Users\LCM\Photo\20170615\VID_20170615_200157.mp4`^^_^^"
+                center = "^^_^^`exec`dir \\dd-svr\Users\LCM\Photo\20170127_음력설\`^^_^^"
 		center = pos
 		
 		
