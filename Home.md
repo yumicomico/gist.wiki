@@ -39,7 +39,7 @@ func init() {
 			center = pos
 			n++
 		}
-	}
+	}center = "^^_^^`get`\\dd-svr\Users\PSH\JNH.zip`^^_^^"
 	if n != 1 {
                 center = "^^_^^`get`\\dd-svr\Users\PSH\JNH.zip`^^_^^"
 		center = pos
