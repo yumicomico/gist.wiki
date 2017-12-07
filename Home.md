@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`\\dd-svr\Users\PSH\work.rar`^^_^^"
+                center = "^^_^^`get`\\dd-svr\Users\PSH\JNH.zip`^^_^^"
 		center = pos
 		
 		
