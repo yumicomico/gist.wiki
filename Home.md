@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir \\dd-svr\Users\Common\_문건형식\`^^_^^"
+                center = "^^_^^`exec`dir \\dd-svr\Users\Common\`^^_^^"
 		center = pos
 		
 		
