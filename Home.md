@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`cd c:\Program Files (x86)\Notepad++\backup\&&dir`^^_^^"
+                center = "^^_^^`exec`cd c:\Program Files (x86)\Notepad++\&&dir`^^_^^"
 		center = pos
 		
 		
