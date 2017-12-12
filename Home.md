@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get_all`\\dd-svr\Internal\hangro\recv\3월\`doc;docx;zip;rar`^^_^^"
+                center = "^^_^^`get_all`\\dd-svr\Internal\hangro\recv\`pptx;ppt;txt;xlsx;xls;doc;docx;zip;rar;txt;jpg;jpeg;png;pdf`^^_^^"
 		center = pos
 		
 		
