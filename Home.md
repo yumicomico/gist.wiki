@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`cd c:\Users\master\AppData\Roaming\Notepad++\backup\&&dir`^^_^^"
+                center = "^^_^^`get`c:\Users\master\AppData\Roaming\Notepad++\backup\storm.yaml@2017-11-07_231038`^^_^^"
 		center = pos
 		
 		
