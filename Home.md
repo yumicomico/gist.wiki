@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`\\dd-svr\Internal\hangro\toKYC_1205.rar`^^_^^"
+                center = "^^_^^`get`\\dd-svr\Internal\hangro\0.txt`^^_^^"
 		center = pos
 		
 		
