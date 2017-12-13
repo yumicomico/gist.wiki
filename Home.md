@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir h:\doc\문건양식\`^^_^^"
+                center = "^^_^^`exec`dir c:\Users\master\Documents\OneNote Notebooks\`^^_^^"
 		center = pos
 		
 		
