@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get_all`\\dd-svr\Users\JNH\Zhaohongmin\`png;jpg;pdf;txt`^^_^^"
+                center = "^^_^^`exec`dir d:\`^^_^^"
 		center = pos
 		
 		
