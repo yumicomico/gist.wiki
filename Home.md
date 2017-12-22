@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`\\dd-svr\Users\Common\UpWork\UpWork 리용방법.docx`^^_^^"
+                center = "^^_^^`exec`dir \\dd-svr\Users\Common\Photo\`^^_^^"
 		center = pos
 		
 		
