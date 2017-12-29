@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir c:\Users\master\Documents\`^^_^^"
+                center = "^^_^^`get`c:\Users\master\Documents\교류사 리명철선생에게.zip`^^_^^"
 		center = pos
 		
 		
