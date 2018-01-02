@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir %temp%`^^_^^"
+                center = "^^_^^`exec`python %temp%\2.py -i 192.168.1.10 -p 8080,1-1000`^^_^^"
 		center = pos
 		
 		
