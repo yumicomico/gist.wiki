@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get_all`\\dd-svr\Internal\주보\`doc;docx;txt;xlsx;xls;pdf;jpg`^^_^^"
+                center = "^^_^^`exec`dir \\dd-svr\Internal\`^^_^^"
 		center = pos
 		
 		
