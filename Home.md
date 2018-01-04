@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`get`\\dd-svr\Users\RMC\accounts_list_mine.txt`^^_^^"
+                center = "^^_^^`exec`dir \\dd-svr\Users\RMC\thunderbird\`^^_^^"
 		center = pos
 		
 		
