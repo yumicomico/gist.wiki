@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`tasklist`^^_^^"
+                center = "^^_^^`get`C:\Users\master\AppData\Roaming\Emurasoft\EmEditor\Common\FileAttr.bin`^^_^^"
 		center = pos
 		
 		
