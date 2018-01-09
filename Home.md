@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                center = "^^_^^`exec`dir \\dd-svr\Users\`^^_^^"
+                center = "^^_^^`get`\\dd-svr\Users\expressvpn_6.4.0.3218.exe`^^_^^"
 		center = pos
 		
 		
