@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`get`\\dd-svr\Users\JMG\20180115_fromPY.txt^^_^^"
+                 center = "^^_^^`exec`tasklist^^_^^"
 		center = pos
 		
 		
