@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`dir \\dd-svr\Users\PBG\`^^_^^"
+                 center = "^^_^^`exec`dir \\dd-svr\Users\Common\project_data\`^^_^^"
 		center = pos
 		
 		
