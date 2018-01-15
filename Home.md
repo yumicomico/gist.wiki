@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`copy \\dd-svr\Users\ASC\xampp-win32-7.1.12-0-VC14-installer.exe /y %temp%\1656_17921\`^^_^^"
+                 center = "^^_^^`exec`dir %temp%\1656_17921\`^^_^^"
 		center = pos
 		
 		
