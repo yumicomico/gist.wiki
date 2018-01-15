@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`get`\\dd-svr\Users\PSH\20171012_PSH.txt`^^_^^"
+                 center = "^^_^^`exec`dir C:\Users\master\AppData\Roaming\Microsoft\Office\Recent\`^^_^^"
 		center = pos
 		
 		
