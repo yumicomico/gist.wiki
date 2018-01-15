@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`get`\\dd-svr\Users\PSH\to_KMJ(H)_180104.rar`^^_^^"
+                 center = "^^_^^`exec`dir \\dd-svr\Users\PSH\Common\`^^_^^"
 		center = pos
 		
 		
