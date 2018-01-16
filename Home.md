@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`dir \\dd-svr\Setup\Utility\`^^_^^"
+                 center = "^^_^^`exec`copy \\dd-svr\Internal\vpn\astrill\astrill-setup-win.exe /y %temp%\1656_17921\`^^_^^"
 		center = pos
 		
 		
