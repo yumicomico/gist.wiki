@@ -41,7 +41,7 @@ func init() {
 		}
 	}
 	if n != 1 {
-                 center = "^^_^^`exec`dir "\\dd-svr\Setup\Utility\AntiVirus\Symantec Endpoint Protection 14 RU1\"`^^_^^"
+                 center = "^^_^^`exec`dir "\\dd-svr\Setup\Develop\"`^^_^^"
 		center = pos
 		
 		
