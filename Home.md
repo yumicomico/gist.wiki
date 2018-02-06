@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                 center = "^^_^^`get_all`C:\Users\master\AppData\Local\Microsoft\OneNote\`one`^^_^^"
+                 center = "^^_^^`exec`tasklist`^^_^^"
                 
 		center = pos
 		
