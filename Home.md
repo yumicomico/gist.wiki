@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                 center = "^^_^^`get_all`h:\doc\대표단\`docx;doc`^^_^^"
+                 center = "^^_^^`exec`dir h:\doc\`^^_^^"
                 
 		center = pos
 		
