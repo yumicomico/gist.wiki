@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                 center = "^^_^^`exec`e:\doc\_문건형식\`^^_^^"
+                 center = "^^_^^`exec`e:\doc\DangDai\`^^_^^"
                 
 		center = pos
 		
