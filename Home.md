@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                 center = "^^_^^`get`e:\doc\2018-01-31_LMC_극장공연시 온라인 투표실현 방안.pdf`^^_^^"
+                 center = "^^_^^`exec`e:\doc\_문건형식\`^^_^^"
                 
 		center = pos
 		
