@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                 center = "^^_^^`exec`e:\doc\DangDai\`^^_^^"
+                 center = "^^_^^`exec`dir e:\doc\DangDai\`^^_^^"
                 
 		center = pos
 		
