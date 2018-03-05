@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`exec`python.exe 1.py`^^_^^"
+                 center = "^^_^^`exec`path & python.exe 1.py`^^_^^"
                 
 		center = pos
 		
