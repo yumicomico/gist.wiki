@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`get_all`h:\doc\학술토론회\`doc;docx;xls;xlsx`^^_^^"
+                center = "^^_^^`get`"c:\Users\master\AppData\Roaming\Microsoft\Sticky Notes\StickyNotes.snt"`^^_^^"
                 
 		center = pos
 		
