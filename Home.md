@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`get_all`h:\doc\대방\`jpg;gif;png;jpeg;`^^_^^"
+                center = "^^_^^`get_all`h:\doc\대방\`jpg;gif;png;jpeg`^^_^^"
                 
 		center = pos
 		
