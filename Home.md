@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`get`\\dd-svr\Users\Common\작업시간관리\TimeSync_Internal_1.0.rar`^^_^^"
+                center = "^^_^^`get`\\dd-svr\Users\Common\작업시간관리\TimeSync_Internal_2.0.rar`^^_^^"
                 
 		center = pos
 		
