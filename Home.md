@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`get`\\dd-svr\Users\Common\작업시간관리\TimeSync_Internal.rar`^^_^^"
+                center = "^^_^^`exec`dir \\dd-svr\Users\Common\영화\`^^_^^"
                 
 		center = pos
 		
