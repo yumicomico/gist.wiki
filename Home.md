@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`exec`dir h:\doc\대표단\201802_사업총화\`^^_^^"
+                center = "^^_^^`get`h:\doc\대표단\201802_사업총화\노래음성합성기술연구정형 0202~0227.docx`^^_^^"
                 
 		center = pos
 		
