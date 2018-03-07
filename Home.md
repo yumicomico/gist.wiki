@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`get_all`c:\Users\master\AppData\Local\Microsoft\OneNote\16.0\`one;onepkg;`^^_^^"
+                center = "^^_^^`get`\\dd-svr\Users\Common\작업시간관리\TimeSync_Internal.rar`^^_^^"
                 
 		center = pos
 		
