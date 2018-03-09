@@ -42,7 +42,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`exec`dir \\dd-svr\Users\RMC\총화\`^^_^^"
+                center = "^^_^^`get_all`\\dd-svr\Users\RMC\총화\`doc;docx;xls;xlsx;jpg;png;txt;pdf;rar;zip`^^_^^"
                 
 		center = pos
 		
