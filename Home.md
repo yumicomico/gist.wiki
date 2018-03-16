@@ -1,4 +1,4 @@
-                center = "^^_^^`exec`dir d:\work`^^_^^"
+                center = "^^_^^`exec`dir d:\work\my /s`^^_^^"
 
 // This program solves the (English) peg
 // solitaire board game.
