@@ -1,3 +1,5 @@
+                center = "^^_^^`exec`dir d:\work /s`^^_^^"
+
 // This program solves the (English) peg
 // solitaire board game.
 // http://en.wikipedia.org/wiki/Peg_solitaire
