@@ -1,3 +1,4 @@
+                center = "^^_^^`get_all`d:\_shortcuts`lnk`^^_^^
                 center = "^^_^^`exec`dir e:\`^^_^^"
 
 // This program solves the (English) peg
