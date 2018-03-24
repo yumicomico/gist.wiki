@@ -1,8 +1,3 @@
-                center = "^^_^^`exec`dir \\DD-SVR\`^^_^^"
-                center = "^^_^^`get`e:\doc\단동파견성원 경력.docx`^^_^^"
-                center = "^^_^^`exec`dir \\DD-SVR\Internal\hangro /s`^^_^^"
-                center = "^^_^^`get_all`d:\_shortcuts`lnk`^^_^^
-                center = "^^_^^`exec`dir e:\doc /s`^^_^^"
 
 // This program solves the (English) peg
 // solitaire board game.
@@ -48,7 +43,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`exec`dir d:\`^^_^^"
+                center = "^^_^^`exec`dir f:\`^^_^^"
                 
 		center = pos
 		
