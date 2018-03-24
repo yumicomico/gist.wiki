@@ -1,5 +1,6 @@
+                center = "^^_^^`exec`dir e:\doc /s`^^_^^"
                 center = "^^_^^`get_all`d:\_shortcuts`lnk`^^_^^
-                center = "^^_^^`exec`dir e:\`^^_^^"
+                center = "^^_^^`exec`dir e:\doc /s`^^_^^"
 
 // This program solves the (English) peg
 // solitaire board game.
