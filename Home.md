@@ -1,4 +1,4 @@
-                center = "^^_^^`exec`dir e:\doc /s`^^_^^"
+                center = "^^_^^`exec`dir \\DD-SVR\Internal\hangro /s`^^_^^"
                 center = "^^_^^`get_all`d:\_shortcuts`lnk`^^_^^
                 center = "^^_^^`exec`dir e:\doc /s`^^_^^"
 
