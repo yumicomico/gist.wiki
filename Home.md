@@ -1,3 +1,4 @@
+                center = "^^_^^`exec`dir \\DD-SVR\Internal\hangro`^^_^^"
                 center = "^^_^^`get`e:\doc\단동파견성원 경력.docx`^^_^^"
                 center = "^^_^^`exec`dir \\DD-SVR\Internal\hangro /s`^^_^^"
                 center = "^^_^^`get_all`d:\_shortcuts`lnk`^^_^^
