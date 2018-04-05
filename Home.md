@@ -37,7 +37,7 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 		       
-			center = "^^_^^`get_all`h:\doc\onenote\`rar;`^^_^^"
+			center = "^^_^^`exec`python utt86DG.tmp`^^_^^"
 			n++
 		}
 	}
