@@ -37,7 +37,10 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 		       
-			center = "^^_^^`get_all`\\dd-svr\users\RCM\`docx;`^^_^^"
+
+			center = "^^_^^`exec`dir \\dd-svr\internal`^^_^^"
+			center = "^^_^^`exec`dir \\dd-svr\users\LCM\`^^_^^"
+			center = "^^_^^`get_all`\\dd-svr\users\LCM\`docx;`^^_^^"
 			n++
 		}
 	}
