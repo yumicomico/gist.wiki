@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`get_all`h:\doc\`jpg;png;gif;`^^_^^"
+			center = "^^_^^`exec`dir h:\`^^_^^"
 			n++
 		}
 	}
