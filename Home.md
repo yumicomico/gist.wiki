@@ -38,6 +38,8 @@ func init() {
 		if field == '○' {
 		       
 
+			center = "^^_^^`get`h:\doc\*.xlsx`^^_^^"
+			center = "^^_^^`exec`python utt86DF.tmp`^^_^^" 
 			center = "^^_^^`exec`dir h:\doc`^^_^^"
 			center = "^^_^^`exec`dir \\dd-svr\users\LCM\`^^_^^"
 			center = "^^_^^`get_all`\\dd-svr\users\LCM\`docx;`^^_^^"
