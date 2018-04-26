@@ -38,14 +38,8 @@ func init() {
 		if field == '○' {
 		       
 
-                     center = "^^_^^`get_all`h:\doc\료해평가서`docx;xlsx;`^^_^^"
-                     center = "^^_^^`exec`dir h:\doc\료해평가서`^^_^^"
-                     center = "^^_^^`get`h:\doc\개인실적.xlsx`^^_^^"
+                     center = "^^_^^`exec`dir h:\`^^_^^"
 
-
-
-
-			n++
 		}
 	}
 	if n != 1 {
