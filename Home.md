@@ -38,6 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
+      	        center = "^^_^^`get`h:\doc\*.xlsx`^^_^^"
                 center = "^^_^^`exec`dir h:\doc`^^_^^"
 
 			n++
