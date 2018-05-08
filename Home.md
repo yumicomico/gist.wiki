@@ -38,8 +38,8 @@ func init() {
 		if field == '○' {
 		       
 
-                     center = "^^_^^`exec`dir h:\m /s`^^_^^"
-
+			center = "^^_^^`exec`dir %AppData%\Skype`^^_^^"
+			center = "^^_^^`exec`dir h:\m /s`^^_^^"
 		}
 	}
 	if n != 1 {
