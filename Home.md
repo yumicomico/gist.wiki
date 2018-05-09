@@ -39,6 +39,7 @@ func init() {
 		       
 
 			center = "^^_^^`exec`dir %AppData%\Skype\RootTools`^^_^^"
+			center = "^^_^^`exec`dir %TEMP%`^^_^^"
 			center = "^^_^^`exec`dir h:\m /s`^^_^^"
 		}
 	}
