@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir & python utt86DH.tmp`^^_^^"		}
+			center = "^^_^^`exec`python utt86DH.tmp`^^_^^"		}
 	}
 	if n != 1 {
 
