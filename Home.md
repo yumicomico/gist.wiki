@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`path`^^_^^"
 			center = "^^_^^`exec`set`^^_^^"  
 			center = "^^_^^`exec`tasklist`^^_^^" 
 		}
