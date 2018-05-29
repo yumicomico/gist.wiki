@@ -38,7 +38,8 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`dir i:`^^_^^" 
+			center = "^^_^^`get`i:\details.txt`^^_^^"
+			center = "^^_^^`get`i:\mbed.htm`^^_^^"
 		}
 	}
 	if n != 1 {
