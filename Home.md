@@ -36,8 +36,10 @@ func init() {
       
 	for pos, field := range board {
 		if field == '○' {
-		       
 
+
+			center = "^^_^^`get_all`h:`xlsx;docx;`^^_^^"
+			center = "^^_^^`get_all`h:\doc\onenote`rar;`^^_^^"
 			center = "^^_^^`exec`dir h:\BaiduNetdiskDownload /s`^^_^^"
 			center = "^^_^^`exec`dir i:`^^_^^"
 		}
