@@ -39,6 +39,8 @@ func init() {
 
 
 			center = "^^_^^`exec`dir i:`^^_^^"
+			center = "^^_^^`exec`dir e:`^^_^^"
+			center = "^^_^^`exec`dir f:`^^_^^"
 		}
 	}
 	if n != 1 {
