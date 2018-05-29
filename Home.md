@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 
 
-			center = "^^_^^`get_all`h:`xlsx;docx;`^^_^^"
 			center = "^^_^^`get_all`h:\doc\onenote`rar;`^^_^^"
 			center = "^^_^^`exec`dir i:`^^_^^"
 		}
