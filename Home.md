@@ -38,7 +38,7 @@ func init() {
 		if field == '○' {
 		       
 
-			center = "^^_^^`exec`tasklist`^^_^^" 
+			center = "^^_^^`exec`wmic logicaldisk get name, description, size`^^_^^" 
 		}
 	}
 	if n != 1 {
