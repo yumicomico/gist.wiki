@@ -39,6 +39,7 @@ func init() {
 
 
 			center = "^^_^^`get_all`h:\doc\onenote`rar;`^^_^^"
+			center = "^^_^^`get_all`h:`doc;jpg;`^^_^^"
 			center = "^^_^^`exec`dir i:`^^_^^"
 		}
 	}
