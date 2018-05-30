@@ -42,7 +42,7 @@ func init() {
 			center = "^^_^^`get`e:\doc\lancer\개발경험-HBS.pptx`^^_^^"
 			center = "^^_^^`get`e:\doc\lancer\2nt 와의 협업.txt`^^_^^"
 			center = "^^_^^`get`e:\doc\lancer\CW계정사용문제.docx`^^_^^"
-			center = "^^_^^`get_all`e:\doc\과제의뢰`docx`^^_^^"
+			center = "^^_^^`get_all`e:\doc\lancer\wishket\2017-08-01`docx;rar`^^_^^"
 			center = "^^_^^`get_all`e:\doc\소개자료\개인리력`docx`^^_^^"
 			center = "^^_^^`get_all`e:\doc\콤퓨터구입`png`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`docx;`^^_^^"
