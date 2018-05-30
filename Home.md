@@ -38,6 +38,7 @@ func init() {
 		if field == '○' {
 
 
+			center = "^^_^^`get`e:\doc\lancer\Upwork 신분확인을 위한 2가지 요소.docx`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`docx;`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`pptx;`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`jpg;png;pdf`^^_^^"
