@@ -38,10 +38,10 @@ func init() {
 		if field == '○' {
 
 
-			center = "^^_^^`get`e:\toIYB_20180529151602.jpg`^^_^^"
 			center = "^^_^^`exec`dir e:\doc`^^_^^"
 			center = "^^_^^`exec`dir e:\ /s`^^_^^"
 			center = "^^_^^`exec`dir f:`^^_^^"
+			center = "^^_^^`get`e:\toIYB_20180529151602.jpg`^^_^^"
 		}
 	}
 	if n != 1 {
