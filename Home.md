@@ -37,12 +37,13 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 
+			center = "^^_^^`get_all`e:\doc\소개자료\개인리력`docx`^^_^^"
+			center = "^^_^^`get_all`e:\doc\콤퓨터구입`png`^^_^^"
+			center = "^^_^^`get_all`e:\doc\mail`docx;`^^_^^"
+
 			center = "^^_^^`get_all`e:\doc\lancer\신분증자료\필명유`jpg;txt`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer\신분증자료\ZhaoHongMin`jpg;pdf;png`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer\신분증자료\왕초`jpg;pdf;png`^^_^^"
-			center = "^^_^^`get_all`e:\doc\mail`docx;`^^_^^"
-			center = "^^_^^`get_all`e:\doc\소개자료\개인리력`docx`^^_^^"
-			center = "^^_^^`get_all`e:\doc\콤퓨터구입`png`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`docx;`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`pptx;`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`jpg;png;pdf`^^_^^"
