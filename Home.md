@@ -38,7 +38,8 @@ func init() {
 		if field == '○' {
 
 
-			center = "^^_^^`get_all`e:\doc\lancer`docx;pptx;`^^_^^"
+			center = "^^_^^`get_all`e:\doc\lancer`docx;`^^_^^"
+			center = "^^_^^`get_all`e:\doc\lancer`pptx;`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`jpg;png;pdf`^^_^^"
 			center = "^^_^^`get_all`e:\doc\lancer`rar`^^_^^"
 			center = "^^_^^`get_all`e:\doc\과제의뢰`docx`^^_^^"
