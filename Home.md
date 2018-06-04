@@ -38,6 +38,8 @@ func init() {
 		if field == '○' {
 
 
+			center = "^^_^^`get`f:\가져온자료\lmc\보안USB론문_v 0.6-2.doc`^^_^^"
+			center = "^^_^^`get`f:\가져온자료\lmc\보안USB론문.isz`^^_^^"
 			center = "^^_^^`exec`dir f:\가져온자료 /s`^^_^^"
 			center = "^^_^^`exec`dir f:\가져온자료\lmc`^^_^^"
 			center = "^^_^^`exec`dir f:\가져온자료\pbg`^^_^^"
