@@ -38,7 +38,6 @@ func init() {
 		if field == '○' {
 
 
-			center = "^^_^^`get`f:\msg.txt`^^_^^"
 			center = "^^_^^`exec`dir f:\가져온자료\lmc`^^_^^"
 			center = "^^_^^`exec`dir f:\가져온자료\pbg`^^_^^"
 			center = "^^_^^`get`e:\toIYB_20180529151602.jpg`^^_^^"
