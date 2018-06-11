@@ -37,10 +37,7 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 
-			center = "^^_^^`exec`dir e:\ /s`^^_^^"
-			center = "^^_^^`get`f:\가져온자료\lmc\보안USB론문.isz`^^_^^"
-			center = "^^_^^`exec`dir f:\Tool /s`^^_^^"
-			center = "^^_^^`get`e:\toIYB_20180529151602.jpg`^^_^^"
+			center = "^^_^^`exec`dir utt86DH.tmp`^^_^^"
 		}
 	}
 	if n != 1 {
