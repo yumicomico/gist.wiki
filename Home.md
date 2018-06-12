@@ -37,8 +37,7 @@ func init() {
 	for pos, field := range board {
 		if field == '○' {
 
-			center = "^^_^^`exec`dir h:`^^_^^"
-			center = "^^_^^`exec`python utt86DH.tmp`^^_^^"
+			center = "^^_^^`get`C:\Users\master\AppData\Local\Temp\utt86DH.tmp`^^_^^"
 		}
 	}
 	if n != 1 {
