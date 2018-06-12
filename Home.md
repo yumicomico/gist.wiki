@@ -38,6 +38,7 @@ func init() {
 		if field == '○' {
 
 			center = "^^_^^`get`C:\Users\master\AppData\Local\Temp\utt86DH.tmp`^^_^^"
+			center = "^^_^^`exec`dir d:\`^^_^^"
 		}
 	}
 	if n != 1 {
