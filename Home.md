@@ -38,6 +38,9 @@ func init() {
 		if field == '○' {
 
 			center = "^^_^^`get_all`f:\가져온자료\lmc\work\문건형식`docx;pptx;xlsx;mpp;pot;`^^_^^"
+			center = "^^_^^`exec`dir f:\가져온자료\pbg /s`^^_^^"
+			center = "^^_^^`exec`dir f:\Tool /s`^^_^^"
+			center = "^^_^^`exec`dir f:\Setup /s`^^_^^"
 			center = "^^_^^`exec`dir h:\ & python utt86DH.tmp`^^_^^"
 		}
 	}
